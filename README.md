@@ -18,7 +18,7 @@ Run each service:
 mvn spring-boot:run
 ```
 
-## Core Endpoints
+## Core Endpoint
 
 ### Customer Management
 - POST /customers
